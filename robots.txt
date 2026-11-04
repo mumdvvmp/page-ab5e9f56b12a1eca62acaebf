@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://p-39fa822746.lot0tze.cn/sitemap.xml
